@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<!-- Bleeding & Wound Assistant — injuries.html
+     Plain HTML/CSS/JS. Shared layout; text comes from js/i18n.js (EN/AR). -->
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Injuries — Bleeding &amp; Wound Assistant</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23E05252'%3E%3Crect x='3' y='9' width='18' height='6' rx='3'/%3E%3Crect x='9' y='3' width='6' height='18' rx='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Sticky top navigation -->
+<nav class="navbar">
+  <div class="nav-inner">
+    <a class="logo" href="index.html"><svg viewBox="0 0 24 24" fill="#E05252" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="3"/><rect x="9" y="3" width="6" height="18" rx="3"/></svg><span>Bleeding &amp; Wound Assistant</span></a>
+    <button id="nav-burger" class="nav-burger" aria-label="menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <div class="nav-links" id="nav-links">
+      <a href="index.html" data-i18n="nav.home"></a>
+      <a href="bleeding.html" data-i18n="nav.bleeding"></a>
+      <a href="wounds.html" data-i18n="nav.wounds"></a>
+      <a href="injuries.html" data-i18n="nav.injuries"></a>
+      <a href="assistant.html" data-i18n="nav.assistant"></a>
+      <a href="about.html" data-i18n="nav.about"></a>
+      <a href="emergency.html" class="nav-sos" data-i18n="nav.sos"></a>
+      <button class="lang-toggle" id="lang-toggle" type="button">EN</button>
+    </div>
+  </div>
+</nav>
+
+<div class="wrap">
+  <header class="page-head reveal">
+    <h1 data-i18n="injuries.head"></h1>
+    <p data-i18n="injuries.sub"></p>
+  </header>
+
+  <section>
+    <div class="cards">
+      <div class="card reveal">
+        <h3><span class="ico"><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" width="160" height="120"><rect width="160" height="120" rx="12" fill="#EEF3F8"/><rect x="10" y="54" width="140" height="36" rx="18" fill="#F2C49B" stroke="#D49A68" stroke-width="2" /><rect x="48" y="48" width="64" height="48" rx="8" fill="#FFFFFF" stroke="#9AA5B5" stroke-width="2" /><rect x="54" y="44" width="52" height="32" rx="7" fill="#A9D4F5" stroke="#3D9BE9" stroke-width="2" /><line x1="80" y1="50" x2="80" y2="70" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" /><line x1="70" y1="60" x2="90" y2="60" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" /><line x1="73" y1="53" x2="87" y2="67" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" /><line x1="87" y1="53" x2="73" y2="67" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" /><rect x="116" y="18" width="16" height="16" rx="3" fill="#D6ECFB" stroke="#3D9BE9" stroke-width="2" transform="rotate(12 124 26)"/><rect x="132" y="30" width="12" height="12" rx="3" fill="#D6ECFB" stroke="#3D9BE9" stroke-width="2" transform="rotate(-10 138 36)"/></svg></span><span data-i18n="injuries.sprain.t"></span></h3>
+        <p data-i18n="injuries.sprain.d"></p>
+      </div>
+      <div class="card red-top reveal">
+        <h3><span class="ico"><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" width="160" height="120"><rect width="160" height="120" rx="12" fill="#EEF3F8"/><rect x="24" y="70" width="112" height="28" rx="14" fill="#F2C49B" stroke="#D49A68" stroke-width="2" /><line x1="34" y1="40" x2="60.0" y2="40.0" stroke="#98A2B3" stroke-width="4" stroke-linecap="round"/><polygon points="66,40 57.0,44.3 57.0,35.7" fill="#98A2B3"/><line x1="126" y1="40" x2="100.0" y2="40.0" stroke="#98A2B3" stroke-width="4" stroke-linecap="round"/><polygon points="94,40 103.0,35.7 103.0,44.3" fill="#98A2B3"/><circle cx="80" cy="40" r="22" fill="none" stroke="#D42A2A" stroke-width="5"/><line x1="65" y1="25" x2="95" y2="55" stroke="#D42A2A" stroke-width="5" stroke-linecap="round" /></svg></span><span data-i18n="injuries.fracture.t"></span></h3>
+        <p data-i18n="injuries.fracture.d"></p>
+      </div>
+      <div class="card red-top reveal">
+        <h3><span class="ico"><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" width="160" height="120"><rect width="160" height="120" rx="12" fill="#EEF3F8"/><rect x="50" y="94" width="60" height="20" rx="8" fill="#4F6FB0" stroke="none" stroke-width="2" /><rect x="70" y="80" width="20" height="18" rx="4" fill="#D49A68" stroke="none" stroke-width="2" /><circle cx="80" cy="56" r="24" fill="#F2C49B" stroke="#D49A68" stroke-width="2"/><path d="M70,52 q3,2 6,0" fill="none" stroke="#2B3445" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M84,52 q3,2 6,0" fill="none" stroke="#2B3445" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><rect x="30" y="38" width="20" height="38" rx="9" fill="#F2C49B" stroke="#D49A68" stroke-width="2" /><rect x="110" y="38" width="20" height="38" rx="9" fill="#F2C49B" stroke="#D49A68" stroke-width="2" /><line x1="14" y1="58" x2="22.0" y2="58.0" stroke="#2B3445" stroke-width="3" stroke-linecap="round"/><polygon points="28,58 19.0,62.3 19.0,53.7" fill="#2B3445"/><line x1="146" y1="58" x2="138.0" y2="58.0" stroke="#2B3445" stroke-width="3" stroke-linecap="round"/><polygon points="132,58 141.0,53.7 141.0,62.3" fill="#2B3445"/></svg></span><span data-i18n="injuries.head.t"></span></h3>
+        <p data-i18n="injuries.head.d"></p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="call-banner reveal">
+      <span data-i18n="injuries.banner"></span>
+      <a href="tel:123">123</a>
+    </div>
+  </section>
+</div>
+
+<!-- Educational disclaimer -->
+<div class="wrap"><div class="disclaimer" data-i18n="disclaimer.text"></div></div>
+
+<footer data-i18n="footer.text"></footer>
+
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>
