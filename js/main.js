@@ -81,3 +81,11 @@ const FLOAT_ICONS = `
 <svg class="fl" style="top:22%;left:46%" width="54" height="54" viewBox="0 0 24 24" fill="#23303E"><circle cx="12" cy="12" r="9" stroke="#23303E" stroke-width="1.6" fill="none"/><path d="M12 7v5l3 3" stroke="#23303E" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>
 <svg class="fl" style="top:82%;left:52%" width="58" height="58" viewBox="0 0 24 24" fill="#E05252"><path d="M4 12c2-2 4-2 6 0s4 2 6 0 4-2 6 0" stroke="#E05252" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>
 `;
+
+// Fill every illustration placeholder from the embedded data-URI bundles.
+document.addEventListener('DOMContentLoaded', function () {
+  document.querySelectorAll('img[data-img]').forEach(function (im) {
+    var m = window.STEP_IMGS || {};
+    if (m[im.dataset.img]) im.src = m[im.dataset.img];
+  });
+});
