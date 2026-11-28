@@ -8,6 +8,7 @@
 
 const I18N = {
   en: {
+    "scen.index.t": "Jump straight to a topic",
     "nav.home": "Home", "nav.bleeding": "Bleeding", "nav.wounds": "Wounds",
     "nav.injuries": "Injuries", "nav.assistant": "AI Assistant",
     "nav.emergency": "Emergency", "nav.about": "About",
@@ -400,6 +401,7 @@ const I18N = {
   },
 
   ar: {
+    "scen.index.t": "اختار الحالة بسرعة",
     "nav.home": "الرئيسية", "nav.bleeding": "النزيف", "nav.wounds": "الجروح",
     "nav.injuries": "الإصابات", "nav.assistant": "المساعد الذكي",
     "nav.emergency": "الطوارئ", "nav.about": "عن المشروع",
