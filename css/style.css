@@ -339,5 +339,5 @@ footer {
   .nav-sos { justify-content: center; }
   .hero h1 { font-size: 1.9rem; }
   .cards, .dodont, .num-grid, .quick-strip { grid-template-columns: 1fr; }
-  .step .step-ico { display: none; }
+  .step .step-ico { width: 56px; height: 56px; }
 }
