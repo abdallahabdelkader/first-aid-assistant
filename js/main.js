@@ -89,3 +89,48 @@ document.addEventListener('DOMContentLoaded', function () {
     if (m[im.dataset.img]) im.src = m[im.dataset.img];
   });
 });
+
+/* ---------- 6. Scenario accordion + quick index (v2.5) ---------- */
+document.addEventListener("DOMContentLoaded", () => {
+  function setOpen(s, open) {
+    const body = s.querySelector(".scen-body");
+    const head = s.querySelector(".scen-head");
+    s.classList.toggle("open", open);
+    if (body) body.hidden = !open;
+    if (head) head.setAttribute("aria-expanded", open ? "true" : "false");
+  }
+  document.querySelectorAll(".scen-head").forEach(h => {
+    h.addEventListener("click", () => {
+      const s = h.closest(".scen");
+      const willOpen = !s.classList.contains("open");
+      document.querySelectorAll(".scen.open").forEach(o => { if (o !== s) setOpen(o, false); });
+      setOpen(s, willOpen);
+    });
+  });
+  document.querySelectorAll(".scen-chip").forEach(c => {
+    c.addEventListener("click", () => {
+      const t = document.getElementById(c.getAttribute("data-target"));
+      if (!t) return;
+      document.querySelectorAll(".scen.open").forEach(o => { if (o !== t) setOpen(o, false); });
+      setOpen(t, true);
+      t.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  });
+});
+
+/* ---------- 7. Tap ripple on scenario cards ---------- */
+document.addEventListener("DOMContentLoaded", () => {
+  document.querySelectorAll(".scen-chip, .scen-head").forEach(el => {
+    el.addEventListener("pointerdown", e => {
+      const rect = el.getBoundingClientRect();
+      const d = Math.max(rect.width, rect.height);
+      const r = document.createElement("span");
+      r.className = "tap-ripple";
+      r.style.width = r.style.height = d + "px";
+      r.style.left = (e.clientX - rect.left - d / 2) + "px";
+      r.style.top = (e.clientY - rect.top - d / 2) + "px";
+      el.appendChild(r);
+      setTimeout(() => r.remove(), 600);
+    });
+  });
+});
