@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<!-- Bleeding & Wound Assistant — assistant.html
+     Plain HTML/CSS/JS. Shared layout; text comes from js/i18n.js (EN/AR). -->
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Assistant — Bleeding &amp; Wound Assistant</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23E05252'%3E%3Crect x='3' y='9' width='18' height='6' rx='3'/%3E%3Crect x='9' y='3' width='6' height='18' rx='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Sticky top navigation -->
+<nav class="navbar">
+  <div class="nav-inner">
+    <a class="logo" href="index.html"><svg viewBox="0 0 24 24" fill="#E05252" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="3"/><rect x="9" y="3" width="6" height="18" rx="3"/></svg><span>Bleeding &amp; Wound Assistant</span></a>
+    <button id="nav-burger" class="nav-burger" aria-label="menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <div class="nav-links" id="nav-links">
+      <a href="index.html" data-i18n="nav.home"></a>
+      <a href="bleeding.html" data-i18n="nav.bleeding"></a>
+      <a href="wounds.html" data-i18n="nav.wounds"></a>
+      <a href="injuries.html" data-i18n="nav.injuries"></a>
+      <a href="assistant.html" data-i18n="nav.assistant"></a>
+      <a href="about.html" data-i18n="nav.about"></a>
+      <a href="emergency.html" class="nav-sos" data-i18n="nav.sos"></a>
+      <button class="lang-toggle" id="lang-toggle" type="button">EN</button>
+    </div>
+  </div>
+</nav>
+
+<div class="wrap">
+  <header class="page-head reveal">
+    <h1 data-i18n="assistant.head"></h1>
+    <p data-i18n="assistant.sub"></p>
+  </header>
+
+  <section>
+    <h2 data-i18n="assistant.chat.t" style="margin-bottom:6px"></h2>
+    <p id="chat-mode" style="color:var(--muted);font-size:.85rem;margin-bottom:10px"></p>
+    <div class="chat-box reveal">
+      <div class="chat-log" id="chat-log"></div>
+      <form class="chat-form" id="chat-form">
+        <input id="chat-input" type="text" data-i18n-ph="assistant.chat.ph" autocomplete="off">
+        <button type="submit" aria-label="send">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M2 21l21-9L2 3v7l15 2-15 2z"/></svg>
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <section>
+    <div class="analyze-box reveal">
+      <h2 data-i18n="assistant.photo.t" style="margin-bottom:6px"></h2>
+      <p data-i18n="assistant.photo.d" style="color:var(--muted);margin-bottom:12px"></p>
+      <label class="drop-label">
+        <input type="file" id="wound-file" accept="image/*" capture="environment">
+        <span style="font-size:2rem">📷</span>
+        <span data-i18n="assistant.photo.drop"></span>
+      </label>
+      <img id="wound-preview" alt="" hidden>
+      <button class="btn btn-red" id="wound-analyze" type="button" hidden data-i18n="assistant.photo.btn"></button>
+      <div id="wound-result" hidden></div>
+      <!-- Optional free Groq key: unlocks live AI chat + photo analysis, saved on this device only -->
+      <div class="api-key-row">
+        <input id="api-key-input" type="password" data-i18n-ph="assistant.key.ph" autocomplete="off">
+        <button class="btn btn-blue" id="api-key-save" type="button" style="padding:10px 18px;font-size:.9rem" data-i18n="assistant.key.save"></button>
+      </div>
+      <p id="api-key-status" style="font-size:.85rem;margin-top:6px;font-weight:700"></p>
+      <p style="font-size:.8rem;color:var(--muted)" data-i18n="assistant.key.help"></p>
+    </div>
+  </section>
+</div>
+
+<!-- Educational disclaimer -->
+<div class="wrap"><div class="disclaimer" data-i18n="disclaimer.text"></div></div>
+
+<footer data-i18n="footer.text"></footer>
+
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+<script src="js/assistant.js"></script>
+</body>
+</html>
