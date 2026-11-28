@@ -396,6 +396,7 @@ const I18N = {
     "inj.electric.s3.d": "Rinse entry/exit burns with cool water like any burn.",
     "inj.electric.s4.t": "Lay them down and monitor",
     "inj.electric.s4.d": "Watch breathing and consciousness until the ambulance arrives.",
+    "src.t": "Sources", "src.d": "This page's guidance follows public first-aid references from the Red Cross (redcross.org), Mayo Clinic (mayoclinic.org), the NHS (nhs.uk) and the WHO (who.int).",
   },
 
   ar: {
@@ -787,5 +788,6 @@ const I18N = {
     "inj.electric.s3.d": "اغسل حروق الدخول والخروج بمية باردة زي أي حرق.",
     "inj.electric.s4.t": "نيّمه وراقبه",
     "inj.electric.s4.d": "راقب التنفس والوعي لحد ما الإسعاف يوصل.",
+    "src.t": "المصادر", "src.d": "محتوى الصفحة دي مبني على إرشادات الإسعافات الأولية المنشورة من الصليب الأحمر (redcross.org) ومايو كلينيك (mayoclinic.org) وNHS (nhs.uk) ومنظمة الصحة العالمية (who.int).",
   }
 };
