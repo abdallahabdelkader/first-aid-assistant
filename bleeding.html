@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<!-- Bleeding & Wound Assistant — bleeding.html
+     Plain HTML/CSS/JS. Shared layout; text comes from js/i18n.js (EN/AR). -->
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bleeding — Bleeding &amp; Wound Assistant</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23E05252'%3E%3Crect x='3' y='9' width='18' height='6' rx='3'/%3E%3Crect x='9' y='3' width='6' height='18' rx='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Sticky top navigation -->
+<nav class="navbar">
+  <div class="nav-inner">
+    <a class="logo" href="index.html"><svg viewBox="0 0 24 24" fill="#E05252" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="3"/><rect x="9" y="3" width="6" height="18" rx="3"/></svg><span>Bleeding &amp; Wound Assistant</span></a>
+    <button id="nav-burger" class="nav-burger" aria-label="menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <div class="nav-links" id="nav-links">
+      <a href="index.html" data-i18n="nav.home"></a>
+      <a href="bleeding.html" data-i18n="nav.bleeding"></a>
+      <a href="wounds.html" data-i18n="nav.wounds"></a>
+      <a href="injuries.html" data-i18n="nav.injuries"></a>
+      <a href="assistant.html" data-i18n="nav.assistant"></a>
+      <a href="about.html" data-i18n="nav.about"></a>
+      <a href="emergency.html" class="nav-sos" data-i18n="nav.sos"></a>
+      <button class="lang-toggle" id="lang-toggle" type="button">EN</button>
+    </div>
+  </div>
+</nav>
+
+<div class="wrap">
+  <header class="page-head reveal">
+    <h1 data-i18n="bleeding.head"></h1>
+    <p data-i18n="bleeding.sub"></p>
+  </header>
+
+  <section>
+    <div class="steps">
+      <div class="step red-step reveal"><div><h3 data-i18n="bleeding.s1.t"></h3><p data-i18n="bleeding.s1.d"></p></div><svg class="step-ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" width="160" height="120"><rect width="160" height="120" rx="12" fill="#EEF3F8"/><rect x="56" y="10" width="48" height="100" rx="10" fill="#2B3445" stroke="none" stroke-width="2" /><rect x="62" y="20" width="36" height="78" rx="4" fill="#FFFFFF" stroke="none" stroke-width="2" /><rect x="77" y="26" width="6" height="16" rx="0" fill="#D42A2A" stroke="none" stroke-width="2" /><rect x="72" y="31" width="16" height="6" rx="0" fill="#D42A2A" stroke="none" stroke-width="2" /><text x="80" y="66" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#D42A2A" text-anchor="middle">123</text><circle cx="80" cy="84" r="7" fill="#2E9E6B" stroke="none" stroke-width="2"/><path d="M76.5,86 q-1,-3 1.5,-5 l2,2 l-1.2,1.6 q1,1.6 2.4,2.4 l1.6,-1.2 l2,2 q-2,3 -5,0.4z" fill="#FFFFFF" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M112,30 q10,8 0,16" fill="none" stroke="#F2A900" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M120,24 q16,14 0,28" fill="none" stroke="#F2A900" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M48,30 q-10,8 0,16" fill="none" stroke="#F2A900" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M40,24 q-16,14 0,28" fill="none" stroke="#F2A900" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /></svg></div>
+      <div class="step reveal"><div><h3 data-i18n="bleeding.s2.t"></h3><p data-i18n="bleeding.s2.d"></p></div><svg class="step-ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" width="160" height="120"><rect width="160" height="120" rx="12" fill="#EEF3F8"/><rect x="14" y="72" width="132" height="30" rx="15" fill="#F2C49B" stroke="#D49A68" stroke-width="2" /><path d="M68,90 l6,-6 l6,6 l6,-6 l6,6" fill="none" stroke="#D42A2A" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /><rect x="54" y="66" width="52" height="26" rx="5" fill="#FFFFFF" stroke="#9AA5B5" stroke-width="2" /><circle cx="80" cy="79" r="6" fill="#D42A2A" stroke="none" stroke-width="2"/><rect x="58" y="32" width="44" height="32" rx="12" fill="#F2C49B" stroke="#D49A68" stroke-width="2" /><circle cx="66" cy="34" r="6" fill="#F2C49B" stroke="#D49A68" stroke-width="1.5"/><circle cx="76" cy="30" r="6" fill="#F2C49B" stroke="#D49A68" stroke-width="1.5"/><circle cx="86" cy="30" r="6" fill="#F2C49B" stroke="#D49A68" stroke-width="1.5"/><circle cx="96" cy="34" r="6" fill="#F2C49B" stroke="#D49A68" stroke-width="1.5"/><rect x="58" y="38" width="44" height="26" rx="10" fill="#F2C49B" stroke="none" stroke-width="2" /><line x1="80" y1="4" x2="80.0" y2="22.0" stroke="#2B3445" stroke-width="3.5" stroke-linecap="round"/><polygon points="80,28 75.7,19.0 84.3,19.0" fill="#2B3445"/></svg></div>
+      <div class="step reveal"><div><h3 data-i18n="bleeding.s3.t"></h3><p data-i18n="bleeding.s3.d"></p></div><svg class="step-ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" width="160" height="120"><rect width="160" height="120" rx="12" fill="#EEF3F8"/><line x1="10" y1="102" x2="150" y2="102" stroke="#98A2B3" stroke-width="3" stroke-linecap="round" /><rect x="122" y="72" width="28" height="30" rx="4" fill="#F2A900" stroke="#B07A00" stroke-width="1.5" /><rect x="34" y="80" width="72" height="20" rx="10" fill="#4F6FB0" stroke="none" stroke-width="2" /><circle cx="26" cy="88" r="13" fill="#F2C49B" stroke="#D49A68" stroke-width="2"/><path d="M100,92 L134,66" fill="none" stroke="#4F6FB0" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" /><circle cx="136" cy="63" r="6" fill="#F2C49B" stroke="#D49A68" stroke-width="1.5"/></svg></div>
+      <div class="step reveal"><div><h3 data-i18n="bleeding.s4.t"></h3><p data-i18n="bleeding.s4.d"></p></div><svg class="step-ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" width="160" height="120"><rect width="160" height="120" rx="12" fill="#EEF3F8"/><rect x="38" y="72" width="84" height="20" rx="5" fill="#FFFFFF" stroke="#9AA5B5" stroke-width="2" /><ellipse cx="80" cy="82" rx="26" ry="6" fill="#D42A2A" opacity="0.85"/><rect x="46" y="48" width="68" height="20" rx="5" fill="#FFFFFF" stroke="#4F6FB0" stroke-width="3" /><line x1="80" y1="6" x2="80.0" y2="34.0" stroke="#2B3445" stroke-width="3.5" stroke-linecap="round"/><polygon points="80,40 75.7,31.0 84.3,31.0" fill="#2B3445"/><circle cx="130" cy="28" r="13" fill="#2E9E6B" stroke="none" stroke-width="2"/><rect x="128" y="21" width="4" height="14" rx="0" fill="#FFFFFF" stroke="none" stroke-width="2" /><rect x="123" y="26" width="14" height="4" rx="0" fill="#FFFFFF" stroke="none" stroke-width="2" /></svg></div>
+      <div class="step red-step reveal"><div><h3 data-i18n="bleeding.s5.t"></h3><p data-i18n="bleeding.s5.d"></p></div><svg class="step-ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" width="160" height="120"><rect width="160" height="120" rx="12" fill="#EEF3F8"/><rect x="10" y="54" width="140" height="32" rx="16" fill="#F2C49B" stroke="#D49A68" stroke-width="2" /><path d="M106,70 l6,-6 l6,6 l6,-6 l6,6" fill="none" stroke="#D42A2A" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M112,84 q4.800000000000001,7.2 0,10.4 q-4.800000000000001,-3.2 0,-10.4z" fill="#D42A2A" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><rect x="46" y="50" width="16" height="40" rx="3" fill="#4F6FB0" stroke="none" stroke-width="2" /><line x1="48" y1="62" x2="60" y2="62" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" /><line x1="48" y1="72" x2="60" y2="72" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" /><rect x="50" y="24" width="8" height="30" rx="3" fill="#F2A900" stroke="#B07A00" stroke-width="2" /><line x1="62" y1="104" x2="118" y2="104" stroke="#2B3445" stroke-width="2.5" stroke-linecap="round" /><line x1="62" y1="99" x2="62" y2="109" stroke="#2B3445" stroke-width="2.5" stroke-linecap="round" /><line x1="118" y1="99" x2="118" y2="109" stroke="#2B3445" stroke-width="2.5" stroke-linecap="round" /><text x="90" y="99" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#2B3445" text-anchor="middle">5-7 cm</text><path d="M22,36 c-9,-9 -4,-16 0,-11 c4,-5 9,2 0,11z" fill="#D42A2A" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></div>
+      <div class="step reveal"><div><h3 data-i18n="bleeding.s6.t"></h3><p data-i18n="bleeding.s6.d"></p></div><svg class="step-ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" width="160" height="120"><rect width="160" height="120" rx="12" fill="#EEF3F8"/><line x1="10" y1="104" x2="150" y2="104" stroke="#98A2B3" stroke-width="3" stroke-linecap="round" /><circle cx="26" cy="90" r="13" fill="#F2C49B" stroke="#D49A68" stroke-width="2"/><rect x="38" y="70" width="106" height="34" rx="12" fill="#F2A900" stroke="none" stroke-width="2" /><line x1="60" y1="74" x2="60" y2="100" stroke="#C98A00" stroke-width="2" stroke-linecap="round" /><line x1="86" y1="74" x2="86" y2="100" stroke="#C98A00" stroke-width="2" stroke-linecap="round" /><line x1="112" y1="74" x2="112" y2="100" stroke="#C98A00" stroke-width="2" stroke-linecap="round" /><path d="M70,54 q6,-8 0,-16 q-6,-8 0,-16" fill="none" stroke="#D42A2A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M96,54 q6,-8 0,-16 q-6,-8 0,-16" fill="none" stroke="#D42A2A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M122,54 q6,-8 0,-16" fill="none" stroke="#D42A2A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></svg></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="card red-top reveal">
+      <h3 data-i18n="bleeding.tourni.t"></h3>
+      <p data-i18n="bleeding.tourni.d"></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="dodont reveal">
+      <div class="do"><h4>✅ <span data-i18n="bleeding.do"></span></h4><ul>
+        <li data-i18n="bleeding.do1"></li><li data-i18n="bleeding.do2"></li><li data-i18n="bleeding.do3"></li>
+      </ul></div>
+      <div class="dont"><h4>⛔ <span data-i18n="bleeding.dont"></span></h4><ul>
+        <li data-i18n="bleeding.dont1"></li><li data-i18n="bleeding.dont2"></li><li data-i18n="bleeding.dont3"></li>
+      </ul></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="call-banner reveal">
+      <span data-i18n="bleeding.banner"></span>
+      <a href="tel:123">123</a>
+    </div>
+  </section>
+</div>
+
+<!-- Educational disclaimer -->
+<div class="wrap"><div class="disclaimer" data-i18n="disclaimer.text"></div></div>
+
+<footer data-i18n="footer.text"></footer>
+
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>
