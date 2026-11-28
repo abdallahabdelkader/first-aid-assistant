@@ -40,6 +40,19 @@
     <p data-i18n="bleeding.sub"></p>
   </header>
 
+
+  <section class="scen-index-wrap reveal">
+    <h2 class="scen-index-title"><span data-i18n="scen.index.t"></span></h2>
+    <div class="scen-index">
+    <button class="scen-chip" data-target="scen-bleed-cap"><img data-img="cut1" alt=""><span data-i18n="bleed.cap.t"></span></button>
+    <button class="scen-chip" data-target="scen-bleed-ven"><img data-img="bl1" alt=""><span data-i18n="bleed.ven.t"></span></button>
+    <button class="scen-chip red" data-target="scen-bleed-art"><img data-img="bld1" alt=""><span data-i18n="bleed.art.t"></span></button>
+    <button class="scen-chip" data-target="scen-injuries-nose"><img data-img="no1" alt=""><span data-i18n="injuries.nose.t"></span></button>
+    <button class="scen-chip red" data-target="scen-bleed-int"><img data-img="abdo" alt=""><span data-i18n="bleed.int.t"></span></button>
+    <button class="scen-chip red" data-target="scen-bleed-stop"><img data-img="bld4" alt=""><span data-i18n="bleed.stop.t"></span></button>
+    </div>
+  </section>
+
   <section>
     <div class="steps">
       <div class="step red-step reveal"><div><h3 data-i18n="bleeding.s1.t"></h3><p data-i18n="bleeding.s1.d"></p></div><img class="step-img" data-img="bld1" alt=""></div>
@@ -59,93 +72,106 @@
   </section>
 
 
-  <section>
-    <div class="card  reveal" style="margin-bottom:16px">
-      <h3><span data-i18n="bleed.cap.t"></span></h3>
-      <p data-i18n="bleed.cap.d"></p>
-    </div>
-    <div class="steps">
-      <div class="step reveal"><div><h3 data-i18n="bleed.cap.s1.t"></h3><p data-i18n="bleed.cap.s1.d"></p></div><img class="step-img" data-img="cut1" alt=""></div>
-      <div class="step reveal"><div><h3 data-i18n="bleed.cap.s2.t"></h3><p data-i18n="bleed.cap.s2.d"></p></div><img class="step-img" data-img="cut2" alt=""></div>
-      <div class="step reveal"><div><h3 data-i18n="bleed.cap.s3.t"></h3><p data-i18n="bleed.cap.s3.d"></p></div><img class="step-img" data-img="cut3" alt=""></div>
-      <div class="step reveal"><div><h3 data-i18n="bleed.cap.s4.t"></h3><p data-i18n="bleed.cap.s4.d"></p></div><img class="step-img" data-img="cut4" alt=""></div>
-      <div class="step reveal"><div><h3 data-i18n="bleed.cap.s5.t"></h3><p data-i18n="bleed.cap.s5.d"></p></div><img class="step-img" data-img="antiseptic" alt=""></div>
-      <div class="step reveal"><div><h3 data-i18n="bleed.cap.s6.t"></h3><p data-i18n="bleed.cap.s6.d"></p></div><img class="step-img" data-img="infection" alt=""></div>
-    </div>
-  </section>
-
-  <section>
-    <div class="card  reveal" style="margin-bottom:16px">
-      <h3><span data-i18n="bleed.ven.t"></span></h3>
-      <p data-i18n="bleed.ven.d"></p>
-    </div>
-    <div class="steps">
-      <div class="step reveal"><div><h3 data-i18n="bleed.ven.s1.t"></h3><p data-i18n="bleed.ven.s1.d"></p></div><img class="step-img" data-img="bl1" alt=""></div>
-      <div class="step reveal"><div><h3 data-i18n="bleed.ven.s2.t"></h3><p data-i18n="bleed.ven.s2.d"></p></div><img class="step-img" data-img="bl2" alt=""></div>
-      <div class="step reveal"><div><h3 data-i18n="bleed.ven.s3.t"></h3><p data-i18n="bleed.ven.s3.d"></p></div><img class="step-img" data-img="bandage" alt=""></div>
-      <div class="step reveal"><div><h3 data-i18n="bleed.ven.s4.t"></h3><p data-i18n="bleed.ven.s4.d"></p></div><img class="step-img" data-img="no4" alt=""></div>
-      <div class="step reveal"><div><h3 data-i18n="bleed.ven.s5.t"></h3><p data-i18n="bleed.ven.s5.d"></p></div><img class="step-img" data-img="monitor" alt=""></div>
-      <div class="step reveal"><div><h3 data-i18n="bleed.ven.s6.t"></h3><p data-i18n="bleed.ven.s6.d"></p></div><img class="step-img" data-img="tetanus" alt=""></div>
+  <section class="scen" id="scen-bleed-cap">
+    <button class="scen-head" aria-expanded="false">
+      <img class="scen-thumb" data-img="cut1" alt="">
+      <span class="scen-head-txt"><span class="scen-title" data-i18n="bleed.cap.t"></span><span class="scen-desc" data-i18n="bleed.cap.d"></span></span>
+      <span class="scen-chev" aria-hidden="true"></span>
+    </button>
+    <div class="scen-body" hidden>
+      <div class="steps">
+        <div class="step"><div><h3 data-i18n="bleed.cap.s1.t"></h3><p data-i18n="bleed.cap.s1.d"></p></div><img class="step-img" data-img="cut1" alt=""></div>
+        <div class="step"><div><h3 data-i18n="bleed.cap.s2.t"></h3><p data-i18n="bleed.cap.s2.d"></p></div><img class="step-img" data-img="cut2" alt=""></div>
+        <div class="step"><div><h3 data-i18n="bleed.cap.s3.t"></h3><p data-i18n="bleed.cap.s3.d"></p></div><img class="step-img" data-img="cut3" alt=""></div>
+        <div class="step"><div><h3 data-i18n="bleed.cap.s4.t"></h3><p data-i18n="bleed.cap.s4.d"></p></div><img class="step-img" data-img="cut4" alt=""></div>
+        <div class="step"><div><h3 data-i18n="bleed.cap.s5.t"></h3><p data-i18n="bleed.cap.s5.d"></p></div><img class="step-img" data-img="antiseptic" alt=""></div>
+        <div class="step"><div><h3 data-i18n="bleed.cap.s6.t"></h3><p data-i18n="bleed.cap.s6.d"></p></div><img class="step-img" data-img="infection" alt=""></div>
+      </div>
     </div>
   </section>
-
-  <section>
-    <div class="card red-top reveal" style="margin-bottom:16px">
-      <h3><span data-i18n="bleed.art.t"></span></h3>
-      <p data-i18n="bleed.art.d"></p>
-    </div>
-    <div class="steps">
-      <div class="step red-step reveal"><div><h3 data-i18n="bleed.art.s1.t"></h3><p data-i18n="bleed.art.s1.d"></p></div><img class="step-img" data-img="bld1" alt=""></div>
-      <div class="step reveal"><div><h3 data-i18n="bleed.art.s2.t"></h3><p data-i18n="bleed.art.s2.d"></p></div><img class="step-img" data-img="bld2" alt=""></div>
-      <div class="step reveal"><div><h3 data-i18n="bleed.art.s3.t"></h3><p data-i18n="bleed.art.s3.d"></p></div><img class="step-img" data-img="bld5" alt=""></div>
-      <div class="step reveal"><div><h3 data-i18n="bleed.art.s4.t"></h3><p data-i18n="bleed.art.s4.d"></p></div><img class="step-img" data-img="bld6" alt=""></div>
-      <div class="step reveal"><div><h3 data-i18n="bleed.art.s5.t"></h3><p data-i18n="bleed.art.s5.d"></p></div><img class="step-img" data-img="pressurepoints" alt=""></div>
-      <div class="step reveal"><div><h3 data-i18n="bleed.art.s6.t"></h3><p data-i18n="bleed.art.s6.d"></p></div><img class="step-img" data-img="notee" alt=""></div>
-    </div>
-  </section>
-
-  <section>
-    <div class="card  reveal" style="margin-bottom:16px">
-      <h3><span data-i18n="injuries.nose.t"></span></h3>
-      <p data-i18n="injuries.nose.d"></p>
-    </div>
-    <div class="steps">
-      <div class="step reveal"><div><h3 data-i18n="injuries.nose.s1.t"></h3><p data-i18n="injuries.nose.s1.d"></p></div><img class="step-img" data-img="no1" alt=""></div>
-      <div class="step reveal"><div><h3 data-i18n="injuries.nose.s2.t"></h3><p data-i18n="injuries.nose.s2.d"></p></div><img class="step-img" data-img="no2" alt=""></div>
-      <div class="step reveal"><div><h3 data-i18n="injuries.nose.s3.t"></h3><p data-i18n="injuries.nose.s3.d"></p></div><img class="step-img" data-img="no3" alt=""></div>
-      <div class="step red-step reveal"><div><h3 data-i18n="injuries.nose.s4.t"></h3><p data-i18n="injuries.nose.s4.d"></p></div><img class="step-img" data-img="no4" alt=""></div>
-      <div class="step reveal"><div><h3 data-i18n="injuries.nose.s5.t"></h3><p data-i18n="injuries.nose.s5.d"></p></div><img class="step-img" data-img="sink" alt=""></div>
-      <div class="step reveal"><div><h3 data-i18n="injuries.nose.s6.t"></h3><p data-i18n="injuries.nose.s6.d"></p></div><img class="step-img" data-img="doctor" alt=""></div>
+  <section class="scen" id="scen-bleed-ven">
+    <button class="scen-head" aria-expanded="false">
+      <img class="scen-thumb" data-img="bl1" alt="">
+      <span class="scen-head-txt"><span class="scen-title" data-i18n="bleed.ven.t"></span><span class="scen-desc" data-i18n="bleed.ven.d"></span></span>
+      <span class="scen-chev" aria-hidden="true"></span>
+    </button>
+    <div class="scen-body" hidden>
+      <div class="steps">
+        <div class="step"><div><h3 data-i18n="bleed.ven.s1.t"></h3><p data-i18n="bleed.ven.s1.d"></p></div><img class="step-img" data-img="bl1" alt=""></div>
+        <div class="step"><div><h3 data-i18n="bleed.ven.s2.t"></h3><p data-i18n="bleed.ven.s2.d"></p></div><img class="step-img" data-img="bl2" alt=""></div>
+        <div class="step"><div><h3 data-i18n="bleed.ven.s3.t"></h3><p data-i18n="bleed.ven.s3.d"></p></div><img class="step-img" data-img="bandage" alt=""></div>
+        <div class="step"><div><h3 data-i18n="bleed.ven.s4.t"></h3><p data-i18n="bleed.ven.s4.d"></p></div><img class="step-img" data-img="no4" alt=""></div>
+        <div class="step"><div><h3 data-i18n="bleed.ven.s5.t"></h3><p data-i18n="bleed.ven.s5.d"></p></div><img class="step-img" data-img="monitor" alt=""></div>
+        <div class="step"><div><h3 data-i18n="bleed.ven.s6.t"></h3><p data-i18n="bleed.ven.s6.d"></p></div><img class="step-img" data-img="tetanus" alt=""></div>
+      </div>
     </div>
   </section>
-
-  <section>
-    <div class="card red-top reveal" style="margin-bottom:16px">
-      <h3><span data-i18n="bleed.int.t"></span></h3>
-      <p data-i18n="bleed.int.d"></p>
-    </div>
-    <div class="steps">
-      <div class="step reveal"><div><h3 data-i18n="bleed.int.s1.t"></h3><p data-i18n="bleed.int.s1.d"></p></div><img class="step-img" data-img="abdo" alt=""></div>
-      <div class="step reveal"><div><h3 data-i18n="bleed.int.s2.t"></h3><p data-i18n="bleed.int.s2.d"></p></div><img class="step-img" data-img="dizzy" alt=""></div>
-      <div class="step red-step reveal"><div><h3 data-i18n="bleed.int.s3.t"></h3><p data-i18n="bleed.int.s3.d"></p></div><img class="step-img" data-img="bld1" alt=""></div>
-      <div class="step reveal"><div><h3 data-i18n="bleed.int.s4.t"></h3><p data-i18n="bleed.int.s4.d"></p></div><img class="step-img" data-img="bld6" alt=""></div>
-      <div class="step reveal"><div><h3 data-i18n="bleed.int.s5.t"></h3><p data-i18n="bleed.int.s5.d"></p></div><img class="step-img" data-img="noteat" alt=""></div>
-      <div class="step reveal"><div><h3 data-i18n="bleed.int.s6.t"></h3><p data-i18n="bleed.int.s6.d"></p></div><img class="step-img" data-img="loosen" alt=""></div>
+  <section class="scen red" id="scen-bleed-art">
+    <button class="scen-head" aria-expanded="false">
+      <img class="scen-thumb" data-img="bld1" alt="">
+      <span class="scen-head-txt"><span class="scen-title" data-i18n="bleed.art.t"></span><span class="scen-desc" data-i18n="bleed.art.d"></span></span>
+      <span class="scen-chev" aria-hidden="true"></span>
+    </button>
+    <div class="scen-body" hidden>
+      <div class="steps">
+        <div class="step red-step"><div><h3 data-i18n="bleed.art.s1.t"></h3><p data-i18n="bleed.art.s1.d"></p></div><img class="step-img" data-img="bld1" alt=""></div>
+        <div class="step"><div><h3 data-i18n="bleed.art.s2.t"></h3><p data-i18n="bleed.art.s2.d"></p></div><img class="step-img" data-img="bld2" alt=""></div>
+        <div class="step"><div><h3 data-i18n="bleed.art.s3.t"></h3><p data-i18n="bleed.art.s3.d"></p></div><img class="step-img" data-img="bld5" alt=""></div>
+        <div class="step"><div><h3 data-i18n="bleed.art.s4.t"></h3><p data-i18n="bleed.art.s4.d"></p></div><img class="step-img" data-img="bld6" alt=""></div>
+        <div class="step"><div><h3 data-i18n="bleed.art.s5.t"></h3><p data-i18n="bleed.art.s5.d"></p></div><img class="step-img" data-img="pressurepoints" alt=""></div>
+        <div class="step"><div><h3 data-i18n="bleed.art.s6.t"></h3><p data-i18n="bleed.art.s6.d"></p></div><img class="step-img" data-img="notee" alt=""></div>
+      </div>
     </div>
   </section>
-
-  <section>
-    <div class="card red-top reveal" style="margin-bottom:16px">
-      <h3><span data-i18n="bleed.stop.t"></span></h3>
-      <p data-i18n="bleed.stop.d"></p>
+  <section class="scen" id="scen-injuries-nose">
+    <button class="scen-head" aria-expanded="false">
+      <img class="scen-thumb" data-img="no1" alt="">
+      <span class="scen-head-txt"><span class="scen-title" data-i18n="injuries.nose.t"></span><span class="scen-desc" data-i18n="injuries.nose.d"></span></span>
+      <span class="scen-chev" aria-hidden="true"></span>
+    </button>
+    <div class="scen-body" hidden>
+      <div class="steps">
+        <div class="step"><div><h3 data-i18n="injuries.nose.s1.t"></h3><p data-i18n="injuries.nose.s1.d"></p></div><img class="step-img" data-img="no1" alt=""></div>
+        <div class="step"><div><h3 data-i18n="injuries.nose.s2.t"></h3><p data-i18n="injuries.nose.s2.d"></p></div><img class="step-img" data-img="no2" alt=""></div>
+        <div class="step"><div><h3 data-i18n="injuries.nose.s3.t"></h3><p data-i18n="injuries.nose.s3.d"></p></div><img class="step-img" data-img="no3" alt=""></div>
+        <div class="step red-step"><div><h3 data-i18n="injuries.nose.s4.t"></h3><p data-i18n="injuries.nose.s4.d"></p></div><img class="step-img" data-img="no4" alt=""></div>
+        <div class="step"><div><h3 data-i18n="injuries.nose.s5.t"></h3><p data-i18n="injuries.nose.s5.d"></p></div><img class="step-img" data-img="sink" alt=""></div>
+        <div class="step"><div><h3 data-i18n="injuries.nose.s6.t"></h3><p data-i18n="injuries.nose.s6.d"></p></div><img class="step-img" data-img="doctor" alt=""></div>
+      </div>
     </div>
-    <div class="steps">
-      <div class="step reveal"><div><h3 data-i18n="bleed.stop.s1.t"></h3><p data-i18n="bleed.stop.s1.d"></p></div><img class="step-img" data-img="bld4" alt=""></div>
-      <div class="step reveal"><div><h3 data-i18n="bleed.stop.s2.t"></h3><p data-i18n="bleed.stop.s2.d"></p></div><img class="step-img" data-img="bld5" alt=""></div>
-      <div class="step reveal"><div><h3 data-i18n="bleed.stop.s3.t"></h3><p data-i18n="bleed.stop.s3.d"></p></div><img class="step-img" data-img="bld3" alt=""></div>
-      <div class="step red-step reveal"><div><h3 data-i18n="bleed.stop.s4.t"></h3><p data-i18n="bleed.stop.s4.d"></p></div><img class="step-img" data-img="bld1" alt=""></div>
-      <div class="step reveal"><div><h3 data-i18n="bleed.stop.s5.t"></h3><p data-i18n="bleed.stop.s5.d"></p></div><img class="step-img" data-img="tourniquet2" alt=""></div>
-      <div class="step red-step reveal"><div><h3 data-i18n="bleed.stop.s6.t"></h3><p data-i18n="bleed.stop.s6.d"></p></div><img class="step-img" data-img="notee" alt=""></div>
+  </section>
+  <section class="scen red" id="scen-bleed-int">
+    <button class="scen-head" aria-expanded="false">
+      <img class="scen-thumb" data-img="abdo" alt="">
+      <span class="scen-head-txt"><span class="scen-title" data-i18n="bleed.int.t"></span><span class="scen-desc" data-i18n="bleed.int.d"></span></span>
+      <span class="scen-chev" aria-hidden="true"></span>
+    </button>
+    <div class="scen-body" hidden>
+      <div class="steps">
+        <div class="step"><div><h3 data-i18n="bleed.int.s1.t"></h3><p data-i18n="bleed.int.s1.d"></p></div><img class="step-img" data-img="abdo" alt=""></div>
+        <div class="step"><div><h3 data-i18n="bleed.int.s2.t"></h3><p data-i18n="bleed.int.s2.d"></p></div><img class="step-img" data-img="dizzy" alt=""></div>
+        <div class="step red-step"><div><h3 data-i18n="bleed.int.s3.t"></h3><p data-i18n="bleed.int.s3.d"></p></div><img class="step-img" data-img="bld1" alt=""></div>
+        <div class="step"><div><h3 data-i18n="bleed.int.s4.t"></h3><p data-i18n="bleed.int.s4.d"></p></div><img class="step-img" data-img="bld6" alt=""></div>
+        <div class="step"><div><h3 data-i18n="bleed.int.s5.t"></h3><p data-i18n="bleed.int.s5.d"></p></div><img class="step-img" data-img="noteat" alt=""></div>
+        <div class="step"><div><h3 data-i18n="bleed.int.s6.t"></h3><p data-i18n="bleed.int.s6.d"></p></div><img class="step-img" data-img="loosen" alt=""></div>
+      </div>
+    </div>
+  </section>
+  <section class="scen red" id="scen-bleed-stop">
+    <button class="scen-head" aria-expanded="false">
+      <img class="scen-thumb" data-img="bld4" alt="">
+      <span class="scen-head-txt"><span class="scen-title" data-i18n="bleed.stop.t"></span><span class="scen-desc" data-i18n="bleed.stop.d"></span></span>
+      <span class="scen-chev" aria-hidden="true"></span>
+    </button>
+    <div class="scen-body" hidden>
+      <div class="steps">
+        <div class="step"><div><h3 data-i18n="bleed.stop.s1.t"></h3><p data-i18n="bleed.stop.s1.d"></p></div><img class="step-img" data-img="bld4" alt=""></div>
+        <div class="step"><div><h3 data-i18n="bleed.stop.s2.t"></h3><p data-i18n="bleed.stop.s2.d"></p></div><img class="step-img" data-img="bld5" alt=""></div>
+        <div class="step"><div><h3 data-i18n="bleed.stop.s3.t"></h3><p data-i18n="bleed.stop.s3.d"></p></div><img class="step-img" data-img="bld3" alt=""></div>
+        <div class="step red-step"><div><h3 data-i18n="bleed.stop.s4.t"></h3><p data-i18n="bleed.stop.s4.d"></p></div><img class="step-img" data-img="bld1" alt=""></div>
+        <div class="step"><div><h3 data-i18n="bleed.stop.s5.t"></h3><p data-i18n="bleed.stop.s5.d"></p></div><img class="step-img" data-img="tourniquet2" alt=""></div>
+        <div class="step red-step"><div><h3 data-i18n="bleed.stop.s6.t"></h3><p data-i18n="bleed.stop.s6.d"></p></div><img class="step-img" data-img="notee" alt=""></div>
+      </div>
     </div>
   </section>
   <section>
