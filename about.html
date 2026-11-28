@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<!-- Bleeding & Wound Assistant — about.html
+     Plain HTML/CSS/JS. Shared layout; text comes from js/i18n.js (EN/AR). -->
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About — Bleeding &amp; Wound Assistant</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23E05252'%3E%3Crect x='3' y='9' width='18' height='6' rx='3'/%3E%3Crect x='9' y='3' width='6' height='18' rx='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Sticky top navigation -->
+<nav class="navbar">
+  <div class="nav-inner">
+    <a class="logo" href="index.html"><svg viewBox="0 0 24 24" fill="#E05252" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="3"/><rect x="9" y="3" width="6" height="18" rx="3"/></svg><span>Bleeding &amp; Wound Assistant</span></a>
+    <button id="nav-burger" class="nav-burger" aria-label="menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <div class="nav-links" id="nav-links">
+      <a href="index.html" data-i18n="nav.home"></a>
+      <a href="bleeding.html" data-i18n="nav.bleeding"></a>
+      <a href="wounds.html" data-i18n="nav.wounds"></a>
+      <a href="injuries.html" data-i18n="nav.injuries"></a>
+      <a href="assistant.html" data-i18n="nav.assistant"></a>
+      <a href="about.html" data-i18n="nav.about"></a>
+      <a href="emergency.html" class="nav-sos" data-i18n="nav.sos"></a>
+      <button class="lang-toggle" id="lang-toggle" type="button">EN</button>
+    </div>
+  </div>
+</nav>
+
+<div class="wrap">
+  <header class="page-head reveal">
+    <h1 data-i18n="about.head"></h1>
+    <p data-i18n="about.sub"></p>
+  </header>
+  <section>
+    <div class="steps">
+      <div class="step blue-step reveal"><div><h3 data-i18n="about.p1.t"></h3><p data-i18n="about.p1.d"></p></div></div>
+      <div class="step blue-step reveal"><div><h3 data-i18n="about.p2.t"></h3><p data-i18n="about.p2.d"></p></div></div>
+      <div class="step reveal"><div><h3 data-i18n="about.p3.t"></h3><p data-i18n="about.p3.d"></p></div></div>
+      <div class="step blue-step reveal"><div><h3 data-i18n="about.p4.t"></h3><p data-i18n="about.p4.d"></p></div></div>
+    </div>
+  </section>
+</div>
+
+<!-- Educational disclaimer -->
+<div class="wrap"><div class="disclaimer" data-i18n="disclaimer.text"></div></div>
+
+<footer data-i18n="footer.text"></footer>
+
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>
