@@ -215,7 +215,8 @@ body::before {
 .step.blue-step::before { background: var(--blue); }
 .step h3 { font-size: 1.1rem; margin-bottom: 2px; }
 .step p { color: #42505F; font-size: .96rem; }
-.step .step-ico { width: 74px; height: 74px; margin-inline-start: auto; flex-shrink: 0; align-self: center; }
+.step .step-ico { width: 160px; height: auto; margin-inline-start: auto; flex-shrink: 0; align-self: center; border-radius: 12px; }
+.step .step-img { width: 240px; height: auto; margin-inline-start: auto; flex-shrink: 0; align-self: center; border-radius: 12px; box-shadow: var(--shadow); }
 
 /* do / don't two-column blocks */
 .dodont { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 10px; }
@@ -339,5 +340,8 @@ footer {
   .nav-sos { justify-content: center; }
   .hero h1 { font-size: 1.9rem; }
   .cards, .dodont, .num-grid, .quick-strip { grid-template-columns: 1fr; }
-  .step .step-ico { width: 56px; height: 56px; }
+  .step { flex-wrap: wrap; }
+  .step > div { flex: 1 1 calc(100% - 64px); }
+  .step .step-ico { flex-basis: 100%; width: 100%; height: auto; margin: 10px 0 0; }
+  .step .step-img { flex-basis: 100%; width: 100%; height: auto; margin: 10px 0 0; }
 }
