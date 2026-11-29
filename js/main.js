@@ -37,7 +37,7 @@ function currentLang() {
   // ?lang=en / ?lang=ar wins (handy for testing and shared links)
   const q = new URLSearchParams(location.search).get("lang");
   if (q === "en" || q === "ar") { localStorage.setItem("bwa-lang", q); return q; }
-  return localStorage.getItem("bwa-lang") || "en";
+  return localStorage.getItem("bwa-lang") || "ar";
 }
 
 document.addEventListener("DOMContentLoaded", () => {
